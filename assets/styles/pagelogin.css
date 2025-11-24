@@ -1,0 +1,24 @@
+.pageone-container{
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+    font-family: var(--ff-ubuntu);
+
+}
+
+.logo-login{
+    height: 127px;
+}
+.name-logo{
+    font-size: 48px;
+}
+
+.logo-background{
+    opacity:20%;
+
+    height: 458px;
+    transform: translate(-160px,20px);
+    z-index: -5;
+}
