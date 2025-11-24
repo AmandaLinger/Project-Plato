@@ -1,0 +1,58 @@
+.home-container{
+    font-family: var(--ff-ubuntu);
+    margin: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding-top: 130px;
+}
+
+.logo-restaurante{
+    max-height: 127px;
+    margin-bottom: 16px;
+}
+
+.buttons-home-container{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn-home {
+    padding: 16px 100px;
+    border-radius: 100px;
+    border: 4px solid transparent;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: var(--gray-20);
+    color: var(--gray);
+}
+
+.sair{
+    margin-top: 24px;
+    padding: 16px 145px;
+    font-weight: bold;
+    font-size: 14px;
+
+    border-radius: 50px;
+    border: none;
+    background-color: var(--gray);
+    color: var(--white);
+}
+
+
+.btn-sair{
+    display: flex;
+    justify-content: center;
+}
+
+
+.btn-home:hover{
+    border: 4px solid var(--gray);
+}
+.sair:hover{
+    background-color: var(--red);
+}
