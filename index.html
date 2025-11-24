@@ -13,36 +13,44 @@
 
 </head>
 <body>
-
-    <div class="pageone-container">
-        <div class="btn-theme">
-            <button type="radio"></button>
-        </div>
-
-        <div class="logo">
-            <img src="assets/img/logo_plato_preta.png" class="logo-login" alt="Logo Plato">
-            <p class="name-logo">Plato</p>
-        </div>
-
-        <div class="labels-container">
-            <div class="label1">
-                <label for="login"></label>
-                <input type="text" placeholder="Login">
+    <div class="body-container">
+        
+        <div class="pageone-container">
+            <div class="btn-theme">
+                <label class="theme-switch">
+                    <input type="checkbox" id="theme-toggle">
+                    <span class="slider"></span>
+                </label>
             </div>
-            <div class="label2">
-                <label for="password"></label>
-                <input type="text" placeholder="Senha">
+
+            <div class="logo">
+                <img class="logo-login" alt="Logo Plato">
+                <p class="name-logo">Plato</p>
+            </div>
+
+            <div class="labels-container">
+                <div class="label">
+                    <label for="login"></label>
+                    <input type="text" placeholder="Login">
+                </div>
+                <div class="label">
+                    <label for="password"></label>
+                    <input type="text" placeholder="Senha">
+                </div>
+            </div>
+
+            <button class="login-btn">Entrar</button>
+
+            <div class="links-container">
+                <a href="#" class="link">Esqueci a senha</a>
+                <a href="#" class="link">Criar nova conta</a>
             </div>
         </div>
 
-        <button class="login">Entrar</button>
+        <img class="logo-background" alt="Logo-background">
 
-        <div class="links-container">
-            <a href="#">Esqueci a senha</a>
-            <a href="#">Criar nova conta</a>
-        </div>
     </div>
 
-    <img src="assets/img/logo_plato_preta.png" class="logo-background" alt="Logo-background">
+    <script src="assets/js/theme.js"></script>
 </body>
 </html>

@@ -1,0 +1,23 @@
+/*tema escuto*/
+
+body.dark {
+  background: var(--gray);
+  color: var(--white);
+
+  .logo-login{
+    content: url(../img/logo_plato.png);
+  }
+  .logo-background{
+    content: url(../img/logo_plato.png);
+  }
+  .login-btn{
+    background-color: var(--white);
+    color: var(--gray);
+  }
+  .label input{
+    background-color: var(--white-20);
+    }
+    .link{
+        color: var(--white);
+    }
+}

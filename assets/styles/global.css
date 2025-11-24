@@ -1,3 +1,9 @@
 :root{
     --ff-ubuntu: "Ubuntu", sans-serif ;
+
+
+    --gray:#424242;
+    --gray-20: #42424233;
+    --white: #efefef;
+    --white-20: #efefef33;
 }
