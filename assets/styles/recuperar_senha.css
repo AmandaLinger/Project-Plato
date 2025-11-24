@@ -1,0 +1,32 @@
+.page-recuperacao-container{
+    margin-top: 150px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: var(--ff-ubuntu);
+}
+
+
+.inputs-container{
+    display: flex;
+    flex-direction: column;
+    color: var(--gray);
+    font-weight: bold;
+    font-size: 24px;
+}
+.title-label-email{
+    margin-block: 0px 16px;
+    display: flex;
+    justify-content: center;
+}
+
+.inputs-container input{
+    max-width: 280px;
+    padding: 16px 24px;
+    border-radius: 100px;
+    border: none;
+    background-color: var(--gray-20);
+    font-size: 18px;
+    font-weight: bold;
+}
