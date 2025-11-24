@@ -1,0 +1,17 @@
+.voltar {
+    content: url(../img/seta_esquerda.png);
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 50px;
+    background: var(--gray-20);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.restaurante-exemple{
+    height: 60px;
+
+    position: absolute;
+    right: 30px;
+}
